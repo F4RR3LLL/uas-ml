@@ -31,7 +31,7 @@ def muat_data():
     df = pd.DataFrame(iris.data, columns=FITUR)
     df["Spesies"] = [iris.target_names[i] for i in iris.target]
     return df, iris.target
-3
+
 
 df, y_asli = muat_data()
 X = df[FITUR].values
